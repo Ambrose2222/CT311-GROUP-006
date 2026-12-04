@@ -16,6 +16,7 @@ S/N	NAME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; D/PROGRAMME&nbsp;&nbsp;&nbsp;&nbsp;
 6.	NELUSIGWE DICKSON MWANSELE&nbsp;&nbsp;&nbsp;   CE&nbsp;&nbsp;&nbsp;	                                 T24-03-24557
 7.	AENEA KITALI&nbsp;&nbsp;&nbsp;	                TE&nbsp;&nbsp;&nbsp;	                               T24-03-20782
 8. SALOME JOSEPH ILANDA&nbsp;&nbsp;&nbsp;          CE&nbsp;&nbsp;&nbsp;                                  T23-03-14466
+9. NASIR RAMADHAN&nbsp;&nbsp;&nbsp;  CE&nbsp;&nbsp;&nbsp;  T24-03-10390
 
 Assignment Description  
 This assignment focuses on identifying and documenting the smartphone processors used by group members. It involves investigating different smartphone models, identifying their System-on-Chip (SoC), and determining the CPU core types contained in each processor.  
